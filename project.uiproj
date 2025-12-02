@@ -1,0 +1,6 @@
+{
+  "Name": "ExcelToDatabase",
+  "ProjectType": "Process",
+  "Description": "Excel to Database",
+  "MainFile": "Main.xaml"
+}
